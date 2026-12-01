@@ -10,7 +10,7 @@ axum = "0.8"
 chrono = { version = "0.4", features = ["serde"] }
 dotenvy = "0.15"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
-lindera = { version = "6.2", features = ["embed-sudachidict"] }
+lindera = { version = "7.0", features = ["embed-sudachidict"] }
 pulldown-cmark = { version = "0.13", default-features = false }
 rand = "0.10"
 regex = "1"
